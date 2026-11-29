@@ -43,3 +43,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`): a gap answered by a choice elaborates options first: ≥2 rows incl. build & ∀ buy \| adopt candidate; per row fit vs §G & §C, terms quoted from source & dated (licence, price, limits, lock-in), reversibility, falsifying probe = cheapest check that kills it; decision cites its rows; ⊥ trial \| setup before probe passes. pilots: `sherd` T3, then T2 of `docs/federation`'s tool choice|`paradigm/V5`,`paradigm/V6`
