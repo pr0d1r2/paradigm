@@ -43,3 +43,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`): design views (component, data flow) generated from §F, §I & import graph, ⊥ hand-drawn ∴ view ≡ its inputs; gate checks each edge vs code (import \| call), fails on edge ∈ view ∖ code \| code ∖ view ∵ inputs alone miss a flow w/ same imports. graph tool picked via `docs/gap-rounds` T2; pilot `sherd`|`paradigm/V6`,`paradigm/V11`
