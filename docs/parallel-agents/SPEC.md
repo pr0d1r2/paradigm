@@ -41,3 +41,5 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: limits travel w/ work: budget passes w/ work between tools; limit restarting at each handover ⊥ limit|`paradigm/V6`,`paradigm/V17`
+T3|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: count work, ⊥ time: limits in bytes \| items ∴ same result ∀ machine; time = last resort; timed-out result ⊥ cached|`paradigm/V6`,`paradigm/V17`
