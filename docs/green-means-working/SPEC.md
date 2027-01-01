@@ -44,4 +44,3 @@ id|status|task|cites
 T1|x|draft page: ways green lies & check refusing each, what green ⊥ proves yet, evidence, how-to|-
 T2|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: 2nd backend inherits tests, ⊥ code: guarantees written as behaviour-only checks; new backend done when it passes same list. related `paradigm/T24`|`paradigm/V6`,`paradigm/T24`
 T3|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: watcher shows it is alive: anything reporting only problems also reports it runs, else its failure reads as good news. widens `paradigm/V22` from gate to long-running watcher|`paradigm/V6`,`paradigm/V22`
-T4|.|evidence for `paradigm/T28`: 2027-01-01 a private intent session reached the same rule unprompted (branch ⊥ changes check judging it). ⊥ shipped ∴ T28 stays candidate; move into root T28 row at next root ceiling raise|`paradigm/T28`,`paradigm/V6`
