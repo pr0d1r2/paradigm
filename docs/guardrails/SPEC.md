@@ -43,3 +43,8 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`), owner 2027-01-01 as principle: guarantee of a running system proven at run time, ⊥ inferred from config: probe in place, refuse to go on when probe fails; proof cached, key = ∀ input it depends on; probe proves only what it tests ∴ probe list part of spec & grows. ∵ setting silently ignored ≡ setting that works. checker: planted violation per probe, as `paradigm/V21`. widens `paradigm/V21`, `paradigm/V22` from gates to running systems|`paradigm/V6`,`paradigm/V21`,`paradigm/V22`
+T3|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: ∀ probe of T2 has a control: forbidden act shown to succeed w/o protection, else offline machine "proves" network isolation. may fold into T2|`paradigm/V6`,`paradigm/V21`
+T4|.|candidate (`paradigm/V6`), owner 2027-01-01: not checked ≠ clean: crash, timeout, limit \| unsupported input → own visible result & blocks. widens `paradigm/V22` (gate w/ zero steps) to ∀ check|`paradigm/V6`,`paradigm/V22`
+T5|.|candidate (`paradigm/V6`): hostile fixtures generated, ⊥ stored: seeded generator in git, ⊥ its output ∵ stored samples can get repo flagged & steer agents reading it. owner 2027-01-01 for 1 private member; fleet rule proposed, ⊥ owner yes|`paradigm/V6`,`paradigm/V21`
+T6|.|evidence for `paradigm/T27`: 2027-01-01 a private intent session reached the same rule unprompted (∀ law has a test failing when law broken). ⊥ shipped ∴ T27 stays candidate; move into root T27 row at next root ceiling raise|`paradigm/T27`,`paradigm/V6`
