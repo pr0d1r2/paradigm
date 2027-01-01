@@ -43,3 +43,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
 T2|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: human-only step rests on what an agent cannot do (physical touch), ⊥ on a command ∵ agent runs w/ owner's rights. checker: test process as same user tries the step & ! fail. `paradigm/V32` asks approval, ⊥ says how proven|`paradigm/V6`,`paradigm/V32`
+T3|.|candidate (`paradigm/V6`): per release rebuild one node here from its node chain alone; its tests fail → §B; ⊥ member tests (§C) (was root T24)|`paradigm/V6`,`paradigm/V32`

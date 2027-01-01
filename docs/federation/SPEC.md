@@ -44,3 +44,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
 T2|.|candidate (`paradigm/V6`): design views (component, data flow) generated from §F, §I & import graph, ⊥ hand-drawn ∴ view ≡ its inputs; gate checks each edge vs code (import \| call), fails on edge ∈ view ∖ code \| code ∖ view ∵ inputs alone miss a flow w/ same imports. graph tool picked via `docs/gap-rounds` T2; pilot `sherd`|`paradigm/V6`,`paradigm/V11`
+T3|.|`.context-limits` one meaning fleet-wide, as `paradigm/V25` for `.coverage`: sherd reads node chain ceilings, itok reads per-file ceilings from same file & refuses root `SPEC.md` ∴ a member ⊥ gates both (age-plugin-se PR #5, paradigm#8). pick one; other tool's file gets another name; issue in sherd \| itok w/ approval, then own invariant (was root T14)|`paradigm/V11`,`paradigm/V12`,`paradigm/V25`

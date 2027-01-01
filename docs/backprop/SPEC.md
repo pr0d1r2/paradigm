@@ -43,3 +43,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`): mechanical arms: tool does an agent step's mechanical share, LLM only what no check decides; repeated LLM decision → check (was root T22)|`paradigm/V6`,`paradigm/V33`

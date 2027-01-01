@@ -51,3 +51,6 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|actlith `xcode=` pin ⊥ survive `nix develop`: it sets `DEVELOPER_DIR`, the stdenv overwrites it before the shell hook ∴ CI ran the image default Xcode w/o a word; age-plugin-se hands it as `HOST_DEVELOPER_DIR` by hand (PR #9, `131b65e`). pick where the handoff lives (actlith gate kind \| pklith `lib.devShell` \| each member); issue there w/ approval; evidence only, ⊥ invariant until decided (was root T15)|`paradigm/V20`,`paradigm/V28`
+T3|.|pklith cargo row for `paradigm/V28`'s universal check (Swift model: age-plugin-se `gate/universal.sh`); issue w/ approval (was root T17)|`paradigm/V28`,`paradigm/V24`
+T4|.|rollout: pilot sherd, then one PR per repo (was root T20)|`paradigm/V28`,`paradigm/V35`
