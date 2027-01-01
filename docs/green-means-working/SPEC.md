@@ -42,5 +42,5 @@ sib|docs/unflattering-record|page `docs/unflattering-record/README.md`: the publ
 
 id|status|task|cites
 T1|x|draft page: ways green lies & check refusing each, what green ⊥ proves yet, evidence, how-to|-
-T2|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: 2nd backend inherits tests, ⊥ code: guarantees written as behaviour-only checks; new backend done when it passes same list. related `paradigm/T24`|`paradigm/V6`,`paradigm/T24`
+T2|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: 2nd backend inherits tests, ⊥ code: guarantees written as behaviour-only checks; new backend done when it passes same list. related `docs/release:T3`|`paradigm/V6`,`docs/release:T3`
 T3|.|candidate (`paradigm/V6`), proposed 2027-01-01, ⊥ owner yes: watcher shows it is alive: anything reporting only problems also reports it runs, else its failure reads as good news. widens `paradigm/V22` from gate to long-running watcher|`paradigm/V6`,`paradigm/V22`
