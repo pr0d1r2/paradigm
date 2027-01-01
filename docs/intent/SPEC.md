@@ -45,3 +45,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
+T2|.|candidate (`paradigm/V6`), owner 2027-01-01: name form = subject + kind: prefix 1 plain English word for subject, suffix for kind (`-lith` tool, `-lect` language between tools) ∴ reader tells run vs speak from name. `paradigm/V3` asks naming evidence, ⊥ form. checker `review` first|`paradigm/V3`,`paradigm/V6`

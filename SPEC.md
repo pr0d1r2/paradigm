@@ -138,21 +138,14 @@ T9|.|propose pklith catalog profile for `pklith`-checked invariants upstream, by
 T10|.|first tag `v0.1.0` once docs, registry & seed exist; this repo pins it as first member|V40
 T11|.|pre-push: ∀ repo named in committed text checked by `gh repo view`; private ones removed|V37
 T13|.|once `.pklith` exists: waive `paradigm/V3` for this repo, reason B2. `sherdwright` CLI sketch lands in its §I via `sherdwright:T1`; seed prompt template enforces V3 order (`seed:T1`)|V3,V38
-T14|.|`.context-limits` one meaning fleet-wide, as V25 for `.coverage`: sherd reads node chain ceilings, itok reads per-file ceilings from same file & refuses root `SPEC.md` ∴ a member ⊥ gates both (age-plugin-se PR #5, paradigm#8). pick one; other tool's file gets another name; issue in sherd \| itok w/ approval, then own invariant|V11,V12,V25
-T15|.|actlith `xcode=` pin ⊥ survive `nix develop`: it sets `DEVELOPER_DIR`, the stdenv overwrites it before the shell hook ∴ CI ran the image default Xcode w/o a word; age-plugin-se hands it as `HOST_DEVELOPER_DIR` by hand (PR #9, `131b65e`). pick where the handoff lives (actlith gate kind \| pklith `lib.devShell` \| each member); issue there w/ approval; evidence only, ⊥ invariant until decided|V20,V28
-T16|.|characterization stage for inherited code (forks, legacy), between guardrails & first wave (paradigm#22): tests only, ⊥ source change; uncovered lines inventoried (a) testable now (b) after refactor (c) untestable in CI; exclusion cap beside floor, floor only rises, cap only falls; V13 entry criterion for inherited code; trailer value TBD. evidence: age-plugin-se PRs #12, #14 to #19 (2026-10-18; docs/waves, docs/gate). wording = owner's; ⊥ invariant until decided|V13,V18,V24,V25,V36
-T17|.|pklith cargo row for V28's universal check (Swift model: age-plugin-se `gate/universal.sh`); issue w/ approval|V28,V24
 T18|.|DECIDED owner 2026-10-24 (#25): V28's `.cargo/config.toml` ∵ cargo reads it in ∀ 4 build places (pre-push, CI, `buildRustPackage`, bare cargo); ⊥ pipelith alone (CI only). pklith catalog row refuses w/o it, seed writes it (in progress); `lib.devShell` export optional|V28,V20
 T19|.|DECIDED where, owner 2026-10-24 (#25): pipelith sets CI's systems once, incl. Intel macOS; forge renderers render it (actlith refuses `x86_64-darwin` 2026-10-24). runner GitHub's Intel \| self-hosted = owner's, open|V28
-T20|.|rollout: pilot sherd, then one PR per repo|V28,V35
 T21|.|RISK 2026-10-21: nixpkgs 26.05 last w/ x86_64-darwin (pklith T76); decide before nixpkgs-lock bump past 26.05|V20,V28
-T22|.|candidate (V6): mechanical arms: tool does an agent step's mechanical share, LLM only what no check decides; repeated LLM decision → check|V6,V33
 T23|.|candidates (V6), pklith issue w/ approval: §F ⊥owns as path & import check (`xnl graph` \| `ast-grep`); `.duplication` ratchet; `cargo-mutants` weekly|V6,V25,V31
-T24|.|candidate (V6): per release rebuild one node here from its node chain alone; its tests fail → §B; ⊥ member tests (§C)|V6,V32
 T25|.|candidate (V6): strict V46: RED commit tests only, GREEN source only, REFACTOR both w/ ⊥ assertion change; new file: RED adds stub (`orphan`, V44); pklith issue w/ approval|V6,V46,V24,V44
 T26|.|candidate (V6): dual-band mutation widens V31 from Ruby to ∀ language once a dual-band tool ships: code band & test band, floor per band in `.mutants` (⊥ `.coverage`), weekly, outside hk; replaces T23's `cargo-mutants`|V6,V31,V25,V17
-T27|.|candidate (V6): ∀ §V names the test proving it; gate fails when it is deleted \| stops failing vs planted violation|V6,V21,V33
-T28|.|candidate (V6): gate files (`hk.pkl`, `.pklith`, `.coverage`, `.mutants`, `.context-limits`) change only in own commits; CI runs base branch's gate ∴ PR ⊥ loosens gate judging it|V6,V23,V27
+T27|.|candidate (V6): ∀ §V names the test proving it; gate fails when it is deleted \| stops failing vs planted violation. evidence 2027-01-01: a private intent session reached it unprompted; ⊥ shipped|V6,V21,V33
+T28|.|candidate (V6): gate files (`hk.pkl`, `.pklith`, `.coverage`, `.mutants`, `.context-limits`) change only in own commits; CI runs base branch's gate ∴ PR ⊥ loosens gate judging it. evidence 2027-01-01: a private intent session reached it unprompted; ⊥ shipped|V6,V23,V27
 T29|x|this repo's gate: pklith `exists`, `orphan`, `tdd-order` rows for `dev` & `sherdwright`, planted violation each; shims & `.envrc` exempt: ⊥ logic|V45,V46,V21
 
 ## §B BUGS
