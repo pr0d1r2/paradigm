@@ -44,3 +44,4 @@ sib|docs/green-means-working|page `docs/green-means-working/README.md`: why a gr
 id|status|task|cites
 T1|x|draft page: claim, evidence from root §R & members, how-to, where next|-
 T2|.|candidate (`paradigm/V6`): mechanical arms: tool does an agent step's mechanical share, LLM only what no check decides; repeated LLM decision → check (was root T22)|`paradigm/V6`,`paradigm/V33`
+T3|.|candidate (`paradigm/V6`), owner 2027-01-02: fix order = requirement → test → fix: a commit fixing a bug changes the spec (§V \| §B) & a test, else names why in a trailer. widens `paradigm/V33` (bug after green) to ∀ fix ∵ code-only fix leaves spec wrong & class returns. checker: commit-msg step flags a fix w/o spec & test change \| reason. evidence: private fleet practice; ⊥ public member yet|`paradigm/V6`,`paradigm/V27`,`paradigm/V33`
